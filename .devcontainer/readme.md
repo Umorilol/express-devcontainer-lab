@@ -1,0 +1,1 @@
+JSON or Javasricpt Object Notation is used to transfer unstructured data in name : value pairs easily readable for humans. It can be used by many languages outside javascript and is commonly used for transmitting web data or configuration files.  
